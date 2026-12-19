@@ -6,7 +6,7 @@ header('Content-Type: application/json');
 if (!isset($conn)) {
     if (file_exists('../config/db.php')) { require_once '../config/db.php'; }
     elseif (file_exists('config/db.php')) { require_once 'config/db.php'; }
-    else { echo json_encode(['status' => 'error', 'message' => 'db.php ရှာမတွေ့ပါ bro']); exit; }
+    else { echo json_encode(['status' => 'error', 'message' => 'db.php ရှာမတွေ့ပါ']); exit; }
 }
 
 $post_id = isset($_POST['post_id']) ? intval($_POST['post_id']) : 0;
