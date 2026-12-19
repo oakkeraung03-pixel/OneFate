@@ -23,7 +23,7 @@ try {
     $stmt->bind_param("i", $post_id);
     
     if ($stmt->execute()) {
-        echo json_encode(['status' => 'success', 'message' => 'Post ကို စနစ်ထဲကနေ အပြီးတိုင် ဖျက်ဆီးလိုက်ပါပြီ bro။']);
+        echo json_encode(['status' => 'success', 'message' => 'Post ကို စနစ်ထဲကနေ အပြီးတိုင် ဖျက်ဆီးလိုက်ပါပြီ ']);
     } else {
         echo json_encode(['status' => 'error', 'message' => 'Database မှ ဖျက်၍မရပါ။']);
     }
