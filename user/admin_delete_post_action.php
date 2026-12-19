@@ -17,7 +17,7 @@ if ($post_id === 0) {
 }
 
 try {
-    // 💡 Option: ပုံတွေပါ Server ထဲကနေ ဖျက်ပစ်ချင်ရင် ဒီမှာ image_url ကို အရင် SELECT ဆွဲထုတ်ပြီး unlink() သုံးပြီး ဖျက်လို့ရပါတယ်။
+    
     
     $stmt = $conn->prepare("DELETE FROM posts WHERE post_id = ?");
     $stmt->bind_param("i", $post_id);
