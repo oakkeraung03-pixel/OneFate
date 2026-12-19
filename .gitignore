@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+vendor/
+node_modules/
+.DS_Store
+.idea/
+*.log
+*.tmp
+
+# Sensitive Configuration
+/config/db.php
+/config/*.json
+
+# User Uploaded Files
+/uploads/
