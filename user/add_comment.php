@@ -6,13 +6,12 @@ error_reporting(E_ALL);
 
 session_start();
 
-// 🛠️ db.php တကယ်ရှိမည့် နေရာလမ်းကြောင်းများ (မင်းရဲ့ project folder တည်ဆောက်ပုံအပေါ်မူတည်သည်)
 $possible_paths = [
-    '../db.php',                // user folder ရဲ့ အပြင်ဘက် (OneFate အောက်မှာရှိရင်)
-    'db.php',                   // user folder ထဲမှာပဲ ရှိနေရင်
-    '../../db.php',             // ထပ်ဆင့် folder အောက်မှာရှိရင်
-    '../config/db.php',         // config folder ထဲမှာရှိရင်
-    $_SERVER['DOCUMENT_ROOT'] . '/OneFate/db.php' // Absolute path
+    '../db.php',                
+    'db.php',
+    '../../db.php',           
+    '../config/db.php',
+    $_SERVER['DOCUMENT_ROOT'] . '/OneFate/db.php'
 ];
 
 $connected = false;
